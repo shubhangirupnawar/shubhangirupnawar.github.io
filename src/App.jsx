@@ -10,23 +10,15 @@ const NAV_LINKS = ["About", "Experience", "Projects", "Skills", "Contact"];
 
 const STATS = [
   { number: "1+", label: "Years of Experience" },
-  { number: "9", label: "Projects Built" },
-  { number: "3", label: "Domains: Full Stack, Data & AI" },
-  { number: "4", label: "Industry Certifications" },
+  { number: "3", label: "Projects Built" },
+  { number: "3", label: "Domains: Full Stack, Data & AI", wide: true },
 ];
 
 const KEY_ACHIEVEMENTS = [
-  "Built 9 projects across full stack, data automation and AI, using Python, FastAPI, React, Next.js, Node.js and MongoDB.",
+  "Built 3 projects across Java full stack, full stack web and AI, using Java, Python, FastAPI, React, Next.js, Node.js and MongoDB.",
   "Owned data pipelines from extraction through validation, ensuring the data delivered was clean and consistent.",
   "Integrated the Google Gemini API for numeric extraction and brand URL validation in the Eccho-Tracker social media analytics app.",
   "Implemented JWT authentication, bcrypt password hashing and role-based access control with automatic stock deduction in an e-commerce platform.",
-];
-
-const CERTIFICATIONS = [
-  "IBM Certification (IBM)",
-  "Google Cloud Certification (Google Cloud)",
-  "ISO Certification (ISO)",
-  "Infosys Springboard (Infosys)",
 ];
 
 const SPOKEN_LANGUAGES = ["English", "Hindi", "Marathi"];
@@ -56,44 +48,44 @@ const EXPERIENCE_GROUPS = [
 const PROJECTS = [
   {
     id: 1,
+    icon: "🗂️",
+    title: "Employee Management System (Servlet/JSP)",
+    tag: ["Java", "Servlets", "JSP", "JDBC", "MySQL", "BCrypt", "Tomcat"],
+    desc: "Employee management application built with Servlets, JSP and JDBC on a MySQL database.",
+    bullets: [
+      "Built login with session management, employee CRUD (add, view, update, delete) and AJAX (jQuery) calls to servlets.",
+      "Used PreparedStatement for safe database access with MySQL.",
+      "Stored passwords as BCrypt hashes with role-based access (ADMIN / USER); packaged as a WAR with Maven and deployed on Apache Tomcat.",
+    ],
+    github: "https://github.com/shubhangirupnawar",
+    demo: "https://github.com/shubhangirupnawar",
+    accent: "#06b6d4",
+  },
+  {
+    id: 2,
     icon: "📡",
     title: "Eccho-Tracker (Social Follower Tracker)",
     tag: ["FastAPI", "React", "Supabase (PostgreSQL)", "Google Gemini API"],
-    desc: "Full-stack echo/mention tracker with a FastAPI backend, React frontend and Supabase database for brand follower reporting.",
+    desc: "Full stack app with a FastAPI backend, React frontend and Supabase database to track and report brand follower counts.",
     bullets: [
-      "Built FastAPI REST APIs to scrape social media follower counts, using Gemini AI for numeric extraction and brand URL validation.",
-      "Stored monthly and 15th / end-of-month snapshots in Supabase (PostgreSQL) to support trend reporting.",
-      "Developed a responsive React dashboard with comparison graphs, history logs and Excel export of brand reports.",
-      "Optimized API response times and structured data models for scalable operations.",
+      "Built FastAPI REST APIs to collect social media follower counts of brands; used Gemini AI to read the numbers and validate brand URLs.",
+      "Saved follower snapshots (monthly, 15th and end of month) in Supabase (PostgreSQL) for trend reports.",
+      "Built a React dashboard with comparison graphs, history logs and Excel export of brand reports.",
     ],
     github: "https://github.com/shubhangirupnawar/eccho-tracker",
     demo: "https://github.com/shubhangirupnawar/eccho-tracker",
     accent: "#8b5cf6",
   },
   {
-    id: 2,
-    icon: "⛏️",
-    title: "Ecom Review Miner (Review Scraper)",
-    tag: ["Python", "Web Scraping", "Git"],
-    desc: "Review scraper for e-commerce platforms, collecting product reviews from BigBasket and Flipkart.",
-    bullets: [
-      "Built a Python scraper that extracts customer reviews from BigBasket and Flipkart product pages for analysis.",
-      "Demonstrates web scraping and structured data collection across two major e-commerce platforms.",
-    ],
-    github: "https://github.com/shubhangirupnawar/bb-fk-scraper",
-    demo: "https://github.com/shubhangirupnawar/bb-fk-scraper",
-    accent: "#06b6d4",
-  },
-  {
     id: 3,
     icon: "🛒",
     title: "Waterproofing Quick-Patch (E-Commerce Platform)",
-    tag: ["Next.js (App Router)", "Node.js", "Express.js", "MongoDB", "JWT"],
-    desc: "On-demand store for roof patch kits, rubber sprays, sealing tapes and hydraulic cement for urgent monsoon ceiling leaks.",
+    tag: ["Next.js", "Node.js", "Express.js", "MongoDB", "JWT"],
+    desc: "Online store for roof patch kits, sealing tapes and other products for urgent monsoon ceiling leaks.",
     bullets: [
-      "Built responsive, mobile-first Next.js pages (home, product listing with category and search filters, cart, login/register) using reusable components and Tailwind CSS.",
-      "Developed Express.js REST APIs with MongoDB (Mongoose) for authentication, products and orders, using controllers, routes and middleware.",
-      "Implemented JWT authentication with bcrypt password hashing and role-based access (user / admin); built order management with automatic stock deduction, validation and centralized error handling.",
+      "Built mobile-friendly Next.js pages: home, product listing with search and category filter, cart, login / register.",
+      "Built Express.js REST APIs with MongoDB for users, products and orders.",
+      "Added JWT login, bcrypt password hashing and user / admin roles; stock reduces automatically when an order is placed.",
     ],
     github: "https://github.com/shubhangirupnawar",
     demo: "https://github.com/shubhangirupnawar",
@@ -105,42 +97,42 @@ const SKILLS_GROUPS = [
   {
     title: "Languages",
     icon: "💻",
-    items: ["Python", "JavaScript"],
+    items: ["Python", "JavaScript", "Java (Core Java)"],
   },
   {
     title: "Frontend",
     icon: "🎨",
-    items: ["HTML", "React", "Next.js", "Tailwind CSS"],
+    items: ["HTML", "CSS", "JavaScript", "jQuery", "AJAX", "React", "Next.js", "Tailwind CSS"],
   },
   {
     title: "Backend & APIs",
     icon: "⚙️",
-    items: ["Node.js", "Express.js", "FastAPI", "Flask", "REST APIs"],
+    items: ["Node.js", "Express.js", "FastAPI", "REST APIs", "Servlets", "JSP"],
   },
   {
     title: "Database",
     icon: "🗄️",
-    items: ["Supabase (PostgreSQL)", "MongoDB"],
+    items: ["SQL", "Supabase (PostgreSQL)", "MySQL", "MongoDB", "JDBC"],
   },
   {
     title: "Automation & Data",
     icon: "🔄",
-    items: ["Web Scraping", "Data Pipelines", "Data Validation", "Data Visualization", "Google Sheets API"],
+    items: ["Web Scraping", "Data Pipelines", "Data Validation", "Data Visualization"],
   },
   {
     title: "AI & APIs",
     icon: "🤖",
-    items: ["Google Gemini API", "OpenAI Whisper", "Sarvam STT"],
+    items: ["Google Gemini API"],
   },
   {
     title: "Security & Concepts",
     icon: "🔐",
-    items: ["JWT Authentication", "Role-Based Access Control", "bcrypt", "OOP", "Version Control"],
+    items: ["JWT Authentication", "Role-Based Access Control", "BCrypt", "OOP", "Version Control"],
   },
   {
     title: "Tools",
     icon: "🛠️",
-    items: ["Git / GitHub", "VS Code", "PyCharm", "Google Antigravity"],
+    items: ["Git / GitHub", "Maven", "Apache Tomcat", "VS Code", "PyCharm"],
   },
 ];
 
@@ -252,15 +244,15 @@ export default function App() {
           {/* Left */}
           <div className="hero-left">
             <div className="hero-badge">
-              <span className="badge-dot" /> Software Developer
+              <span className="badge-dot" /> Software Developer Engineer
             </div>
             <h1 className="hero-title">
               Hi, I'm<br />
               <span className="gradient-text">Shubhangi Rupnawar</span>
             </h1>
             <p className="hero-role">
-              <TypedText words={["Software Developer", "Python & Full Stack Developer", "Data Automation Engineer", "AI API Integrator"]} />
-              {" "}— building web scraping pipelines, REST APIs, and full stack applications.
+              <TypedText words={["Software Developer Engineer", "Java & Python Full Stack Developer", "Data Automation Engineer", "Backend & AI Developer"]} />
+              {" "}— building web scraping pipelines, full stack apps, and AI-enabled systems.
             </p>
             <div className="hero-cta">
               <button className="btn-primary" onClick={() => scrollTo("Contact")}>
@@ -286,7 +278,7 @@ export default function App() {
           <div className="hero-right">
             <div className="stats-grid">
               {STATS.map(s => (
-                <div className="stat-card" key={s.label}>
+                <div className={`stat-card${s.wide ? " stat-card-wide" : ""}`} key={s.label}>
                   <div className="stat-number gradient-text">{s.number}</div>
                   <div className="stat-label">{s.label}</div>
                 </div>
@@ -313,7 +305,7 @@ export default function App() {
 
       {/* ── FOOTER ── */}
       <footer className="footer">
-        <span>© 2026 Shubhangi Rupnawar &nbsp;·&nbsp; Software Developer</span>
+        <span>© 2026 Shubhangi Rupnawar &nbsp;·&nbsp; Software Developer Engineer</span>
       </footer>
 
       {/* ── RESUME MODAL ── */}
@@ -323,12 +315,12 @@ export default function App() {
             <div className="modal-head">
               <h3>Resume — Shubhangi Rupnawar</h3>
               <div className="modal-head-actions">
-                <a href={`${import.meta.env.BASE_URL}resume.pdf?v=5`} download="Shubhangi_Rupnawar_Resume.pdf" className="btn-primary">⬇ Download</a>
+                <a href={`${import.meta.env.BASE_URL}resume.pdf?v=6`} download="Shubhangi_Rupnawar_Resume.pdf" className="btn-primary">⬇ Download</a>
                 <button className="modal-close" onClick={() => setResumeOpen(false)}>✕</button>
               </div>
             </div>
             <iframe
-              src={`${import.meta.env.BASE_URL}resume.pdf?v=5#toolbar=0&navpanes=0`}
+              src={`${import.meta.env.BASE_URL}resume.pdf?v=6#toolbar=0&navpanes=0`}
               title="Resume"
               className="resume-frame"
             />
@@ -361,16 +353,16 @@ function AboutSection({ sectionsRef }) {
         <div ref={ref} className={`about-content${vis ? " visible" : ""}`}>
           <div className="about-summary">
             <p>
-              Software Developer with <strong>1+ year of hands-on experience</strong> in web scraping, data automation and full stack application development, based in Pune, Maharashtra.
+              Software Developer Engineer with <strong>1+ year of hands-on experience</strong> in web scraping, data automation and full stack development, based in Pune, Maharashtra.
             </p>
             <p>
-              Skilled in <strong>Python, FastAPI, React, Next.js, Node.js and Express.js</strong>, with databases such as <strong>Supabase (PostgreSQL)</strong> and <strong>MongoDB</strong>.
+              Skilled in <strong>Python, Java, FastAPI, React, Next.js, Node.js and Express.js</strong>, with databases such as <strong>Supabase (PostgreSQL), MySQL and MongoDB</strong>.
             </p>
             <p>
-              Experienced in building REST APIs, JWT authentication, role-based access control and AI features using the <strong>Google Gemini API</strong>. Comfortable with Git / GitHub version control and data-security guidelines; built 9 projects across full stack, data and AI.
+              Experienced in REST APIs, JWT authentication, role-based access control and the <strong>Google Gemini API</strong>. Comfortable with Git / GitHub and data-security guidelines; built 3 projects across full stack, data and AI.
             </p>
             <div className="about-tags">
-              {["Python", "Full Stack Development", "Web Scraping", "Data Automation", "REST APIs", "JWT & RBAC"].map(t => (
+              {["Python", "Java Full Stack", "Web Scraping", "Data Automation", "REST APIs", "JWT & RBAC"].map(t => (
                 <span key={t} className="about-tag">{t}</span>
               ))}
             </div>
@@ -397,13 +389,7 @@ function AboutSection({ sectionsRef }) {
               </div>
 
               <div className="card">
-                <div className="about-card-title">Certifications</div>
-                <div className="cert-tags">
-                  {CERTIFICATIONS.map(c => (
-                    <span key={c} className="about-tag">{c}</span>
-                  ))}
-                </div>
-                <div className="about-card-title" style={{ marginTop: "20px" }}>Languages</div>
+                <div className="about-card-title">Languages</div>
                 <div className="cert-tags">
                   {SPOKEN_LANGUAGES.map(lang => (
                     <span key={lang} className="tag">{lang}</span>
@@ -458,7 +444,7 @@ function ProjectsSection({ sectionsRef }) {
   return (
     <section className="section" data-section="Projects" ref={el => { sectionsRef.current["Projects"] = el; }}>
       <div className="section-inner">
-        <SectionHeader label="WHAT I'VE BUILT" title="Projects" desc="Featured projects across Full Stack, Data Automation, and AI." />
+        <SectionHeader label="WHAT I'VE BUILT" title="Projects" desc="3 projects built across Java Full Stack, Full Stack Web, Data Automation, and AI." />
         <div className="projects-grid">
           {PROJECTS.map(p => <ProjectCard key={p.id} p={p} />)}
         </div>
@@ -501,7 +487,7 @@ function SkillsSection({ sectionsRef }) {
   return (
     <section className="section section-alt" data-section="Skills" ref={el => { sectionsRef.current["Skills"] = el; }}>
       <div className="section-inner">
-        <SectionHeader label="CORE COMPETENCIES" title="Skills & Technologies" desc="Technologies, frameworks, AI APIs, and engineering tools across my projects." />
+        <SectionHeader label="CORE COMPETENCIES" title="Skills & Technologies" desc="Technologies, frameworks, databases, and tools across Java Full Stack, Python, and AI." />
         <div className="skills-grid">
           {SKILLS_GROUPS.map((g, i) => <SkillGroup key={i} group={g} idx={i} />)}
         </div>
@@ -539,7 +525,7 @@ function ContactSection({ sectionsRef, getMailHref, setResumeOpen }) {
         <SectionHeader
           label="GET IN TOUCH"
           title="Let's Connect"
-          desc="Looking for a Python, Full Stack, or Data Automation Software Developer? Let's connect."
+          desc="Looking for a Software Developer Engineer across Java Full Stack, Python, or Data Automation? Let's connect."
         />
         <div ref={ref} className={`contact-cards${vis ? " visible" : ""}`}>
           <a href={getMailHref()} target="_blank" rel="noreferrer" className="card ccard">
